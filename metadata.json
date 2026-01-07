@@ -1,0 +1,7 @@
+{
+  "name": "Arewa Tees AI Assistant",
+  "description": "An AI-powered chatbot to assist customers of the Nigerian fashion brand, Arewa Tees.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
